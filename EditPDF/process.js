@@ -87,7 +87,7 @@ export function flattenRage(text) {
   text.trim().split(/\s*,\s*/).forEach(part => {
     if (match = part.match(/^(\d+)$/)) {
       result[parseInt(match[1])] = true;
-    } else if ((match = part.match(/^(\d+)-(\d+)$/)) && match[1] <= match[2]) {
+    } else if ((match = part.match(/^(\d+)-(\d+)$/))) {
       const start = parseInt(match[1]);
       const end = parseInt(match[2]);
       for (let i = start; i <= end; ++i) {
